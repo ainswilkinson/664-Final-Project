@@ -30,10 +30,11 @@ Merging data
 
 **Workflow - Data manipulation:**  
 Visualizations
-- Used plotly library to create scatterplots of each variable against average AQI. First loop creates scatterplots with a trend line overlay. Second loop creates scatterplots color coded by income group (lower, middle, higher). Third loop creates scatterplots color coded by county population size (1 = small, 2 = medium, 3 = large).
+- Used plotly library to create scatterplots of each variable against average AQI. First loop creates scatterplots with a trend line overlay. Second loop creates scatterplots color coded by income group (categorical variable made up of lower, middle, higher). Third loop creates scatterplots color coded by county population size (categorical variable made up of 1 = small, 2 = medium, 3 = large).
 
 Regression model
-- Used statsmodel library to create a linear regression model of the variables with the strongest correlations to worse average air quality.
+- Used statsmodel library to print the slope, intercept, R-squared and P-value for each variable against average AQI.
+- Created a linear regression model of the four variables with strongest correlations to worse average air quality. Two of which are industries and the other two are household fuel sources.
 <br>
 <br>
 
