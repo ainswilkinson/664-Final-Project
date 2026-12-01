@@ -8,6 +8,13 @@ This project analyzes and visualizations relationships between Census variables 
 The motivation behind this project is to target socioeconomic or household factors that are influential in air quality for US citizens and their home regions. Factors that show a correlation with decreased air quality are of highest interest. 
 <br>
 <br>
+[Data Collection Page](data-collection.md)
+<br>
+<br>
+[Data Manipulation Page](data-manipulation.md)
+<br>
+<br>
+
   
 **Libraries:**
 - Census, US, Addfips, Pandas, Plotly, Statsmodel, Time, Requests
