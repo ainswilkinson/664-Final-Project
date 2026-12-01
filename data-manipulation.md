@@ -73,8 +73,9 @@ variables = ['Total Population',
 ```
 
 ### Scatterplots for each variable against AQI with trendlines
+Each graph represents the variable (X) and the average AQI of each county with a trend line. The variables besides Total Population and Median Income are in percentage format.
 
-INSERT IMAGES OF SCATTERPLOTS HERE
+<img width="400" height="300" alt="screenshot" src="Total Population.png" /> <img width="400" height="300" alt="screenshot" src="Median Income.png" /> <img width="400" height="300" alt="screenshot" src="Manufacturing.png" /> <img width="400" height="300" alt="screenshot" src="Utility gas.png" /> <img width="400" height="300" alt="screenshot" src="Electricity.png" /> <img width="400" height="300" alt="screenshot" src="Solar.png" />
 
 ```python
 for i in variables:
@@ -87,7 +88,8 @@ for i in variables:
 
 ### Scatterplots for each variable against AQI, colored by income group 
 
-INSERT IMAGES OF SCATTERPLOTS HERE
+
+<img width="400" height="300" alt="screenshot" src="Total Population_income.png" /> <img width="400" height="300" alt="screenshot" src="Car, Truck, Van_income.png" /> <img width="400" height="300" alt="screenshot" src="Manufacturing_income.png" /> <img width="400" height="300" alt="screenshot" src="Utility gas_income.png" /> <img width="400" height="300" alt="screenshot" src="Electricity_income.png" /> <img width="400" height="300" alt="screenshot" src="Solar_income.png" />
 
 ```python
 for i in variables:
@@ -110,9 +112,9 @@ for i in variables:
 ```
 
 ### Regression calculations for each variable against AQI
-Example results of variables with substantial correlation to AQI.
+Example results of variables with substantial correlation.
 
-![Screenshot of results for a few variables](regression results screenshot.png)
+<img width="430" height="497" alt="screenshot" src="regression results screenshot.png" />
 
 ```python
 for i in variables:
