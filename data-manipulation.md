@@ -112,6 +112,7 @@ for i in variables:
 ### Regression calculations for each variable against AQI
 Example results of variables with substantial correlation to AQI.
 
+![Screenshot of results for a few variables](regression results screenshot.png)
 
 ```python
 for i in variables:
