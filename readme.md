@@ -12,7 +12,6 @@ The motivation behind this project is to target socioeconomic or household facto
 [Data Manipulation Page](data-manipulation.md)
 <br>
 <br>
-
 ### Libraries: 
 - Census, US, Addfips, Pandas, Plotly, Statsmodel, Time, Requests
 <br>
