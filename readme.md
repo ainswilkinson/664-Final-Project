@@ -13,7 +13,7 @@ The motivation behind this project is to target socioeconomic or household facto
 <br>
 <br>
 ### Libraries: 
-- Census, US, Addfips, Pandas, Plotly, Statsmodel, Time, Requests
+- Census, US, Addfips, Pandas, Plotly, Statsmodel, SciPy, Time, Requests
 <br>
     
 ### Workflow - Data collection:
