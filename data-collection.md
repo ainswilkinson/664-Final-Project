@@ -1,6 +1,8 @@
 # Data Collection
 
-The final product of this section is a large dataset of Census data such as income, industries, modes of transportation, race, and household fuel sources and average air quality measurement aggregated by county for September 10th through 20th of 2024. Below is a picture of some of the final dataset. Many counties did not have nearby air quality sampling stations and therefore have no air quality data.
+The final product of this section is a large dataset of Census data such as income, industries, modes of transportation, race, and household fuel sources and average air quality measurement aggregated by county for September 10th through 20th of 2024. 
+
+Below is a picture of some of the final dataset. Many counties did not have nearby air quality sampling stations and therefore have no air quality data.
 
 <img width="543" height="497" alt="image" src="https://github.com/user-attachments/assets/cc9bde26-6990-4244-930b-6bc75a43c362" />
 
