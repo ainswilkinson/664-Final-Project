@@ -87,7 +87,7 @@ for i in variables:
 ```
 
 ### Scatterplots for each variable against AQI, colored by income group 
-
+Each graph represents the variable (X) and the average AQI per county with each county colored by its relative categorical income group. 
 
 <img width="400" height="300" alt="screenshot" src="Total Population_income.png" /> <img width="400" height="300" alt="screenshot" src="Car, Truck, Van_income.png" /> <img width="400" height="300" alt="screenshot" src="Manufacturing_income.png" /> <img width="400" height="300" alt="screenshot" src="Utility gas_income.png" /> <img width="400" height="300" alt="screenshot" src="Electricity_income.png" /> <img width="400" height="300" alt="screenshot" src="Solar_income.png" />
 
@@ -100,8 +100,9 @@ for i in variables:
 ```
 
 ### Scatterplots for each variable against AQI, colored by county size
+Each graph represents the variable (X) and the average AQI per county with each county colored by its relative categorical population size (Small = 1 (green), Medium = 2 (blue), Large = 3 (red)).
 
-INSERT IMAGES OF SCATTERPLOTS HERE
+<img width="400" height="300" alt="screenshot" src="Public Transportation_countysize.png" /> <img width="400" height="300" alt="screenshot" src="Median Income_countysize.png" /> <img width="400" height="300" alt="screenshot" src="Manufacturing_countysize.png" /> <img width="400" height="300" alt="screenshot" src="Utility gas_countysize.png" /> <img width="400" height="300" alt="screenshot" src="Electricity_countysize.png" /> <img width="400" height="300" alt="screenshot" src="Solar_countysize.png" />
 
 ```python
 for i in variables:
@@ -126,7 +127,7 @@ for i in variables:
 
 ### Linear regression model of variables with highest correlation to AQI, indicating contribution to worse air quality
 
-INSERT RESULTS HERE
+<img width="550" height="600" alt="screenshot" src="OLS model results.png" />
 
 ```python
 mod = smf.ols(formula= 'Q("Average AQI") ~ Q("Manufacturing") + Q("Wholesale trade") + Q("Utility gas") + Q("Coal")', data=data)
