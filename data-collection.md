@@ -228,7 +228,7 @@ lat_long_df = pd.DataFrame({
 })
 
 # Use the FIPS and latitude/longitude coordinates to query the EPA AirNow API
-key = "(inset API key)"
+key = "(insert API key)"
 base = "https://www.airnowapi.org/"
 
 start = "2024-09-10"
@@ -276,7 +276,7 @@ for i in range(len(average_aqi)):
             average_aqi[i] = None
 ```
 
-Converted Census data to percentages so that they are useful values for comparison.
+### Convert Census data to percentages so that they are useful values for comparison.
 ```python
 df['County'] = df['County']
 df['FIPS'] = df['FIPS']
@@ -317,7 +317,7 @@ df['Wood'] = df['Wood'] / df['Heating fuel total'] * 100
 df['Solar'] = df['Solar'] / df['Heating fuel total'] * 100
 df['Other fuel'] = df['Other fuel'] / df['Heating fuel total'] * 100
 ```
-Finally, put AQI and Census data together. The result needs some rows removed and further data cleaning. Export to csv.
+### Finally, put AQI and Census data together. The result needs some rows removed and further data cleaning. Export to csv.
 ```python
 merged_df = pd.merge(df, fips_aqi_df, on='FIPS', how='outer')
 
