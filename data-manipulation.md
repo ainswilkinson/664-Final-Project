@@ -14,16 +14,17 @@ import plotly.express as px
 import statsmodels.api as sm
 import statsmodels.formula.api as smf
 
-#SciPy
+# SciPy
 import numpy as np
 import scipy
 from scipy import stats
+
+# Time
+from time import sleep
 ```
 
-### Extra library, making categorical variables, and variable list for functions
+### Making categorical variables and variable list for functions
 ```python
-from time import sleep
-
 data['Income Group'] = pd.cut(
     data['Median Income'], 
     bins=[0, 55000, 85000, float('inf')], 
