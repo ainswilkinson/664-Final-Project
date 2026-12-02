@@ -40,10 +40,12 @@ data['County Size'] = pd.cut(
 # Variable list for loops
 variables = ['Total Population',
  'Median Income',
+    # mode of transportation taken primarily to get to work
  'Car, Truck, Van',
  'Public Transportation',
  'Walk',
  'Bike',
+    # percentage of employment in given industries
  'Agriculture, forestry, fishing and hunting, and mining',
  'Construction',
  'Manufacturing',
@@ -57,13 +59,14 @@ variables = ['Total Population',
  'Arts, entertainment, and recreation, and accommodation and food services',
  'Other',
  'Public Administration',
+    # racial makeup of county
  'White',
  'Black',
  'American/Alaskan Native',
  'Asian',
  'Hawaiian and Pacific Islander',
  'HispanicLatino origin',
- 'Heating fuel total',
+    # percentage of households using given fuel source
  'Utility gas',
  'Bottled or tank gas',
  'Electricity',
