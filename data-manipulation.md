@@ -1,6 +1,6 @@
 # Data Manipulation and Results
 
-The research asked whether there were certain variables that had a profound impact on air quality nationwide. The variables measured against average air quality per county were median income, primary modes of transportation to get to work, proportions of different industries, racial makeup and prevalence of various household fuel sources. 
+The research asked whether there were certain variables that have a profound impact on air quality nationwide. The variables measured against average air quality per county were median income, primary modes of transportation to get to work, proportions of different industries, racial makeup and prevalence of various household fuel sources. 
 
 #### Population, Income and Modes of Transportation
 Population and income both had a slight positive correlation with air quality, which is logical in the context that areas with higher populations and higher median incomes are the larger cities which often experience poorer air quality due to the density of homes and transit. The transportation variables such as car/truck, public transportation, bike, etc. showed little correlation with air quality. The trend line for biking and walking showed a negative correlation with air particulates but the data was not robust enough to make a definitive claim. 
