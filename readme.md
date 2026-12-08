@@ -1,6 +1,6 @@
 ## Measuring and Visualizing the Relationships between Census and Air Quality Data
 <br>
-This project analyzes and visualizations relationships between Census variables and averaged air quality sampling data retrieved from the EPA's AirNow API across US locations in order to discover and examine trends. The Census data is specifically sourced from the American Community Survey from 2024 and includes variables such as population, income, occupation, mode of transportation, race, and household fuel sources. Findings show that factors such as modes of transportation and race do not have a direct link to local air quality. Certain industries and household fuel sources show a link to decreased air quality. 
+This project analyzes and visualizations relationships between Census variables and averaged air quality sampling data retrieved from the EPA's AirNow API across US locations in order to discover and examine trends. The Census data is specifically sourced from the American Community Survey from 2024 and includes variables such as population, median income, industries, modes of transportation, race, and household fuel sources.
 <br>
 <br>
 The motivation behind this project is to target socioeconomic or household factors that are influential in air quality for US citizens and their home regions. Factors that show a correlation with decreased air quality are of highest interest. 
