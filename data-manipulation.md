@@ -1,4 +1,22 @@
-# Data Manipulation
+# Data Manipulation and Results
+
+The research asked whether there were certain variables that had a profound impact on air quality nationwide. The variables measured against average air quality per county were median income, primary modes of transportation to get to work, proportions of different industries, racial makeup and prevalence of various household fuel sources. 
+
+#### Population, Income and Modes of Transportation
+Population and income both had a slight positive correlation with air quality, which is logical in the context that areas with higher populations and higher median incomes are the larger cities which often experience poorer air quality due to the density of homes and transit. The transportation variables such as car/truck, public transportation, bike, etc. showed little correlation with air quality. The trend line for biking and walking showed a negative correlation with air particulates but the data was not robust enough to make a definitive claim. 
+
+#### Industry and Race
+The various industries included in the Census data showed little correlation to increased air particulate matter except for 'manufacturing' (chart below) which had a moderate correlation coefficient of 0.31. Racial demographics showed no correlation to air quality but had unintended correlative value with income data when coloring the scatterplots by income bracket. 
+
+#### Household Fuel Sources
+The variables under this category, particularly those of 'utility gas' and 'electricity' showed the clearest correlation with air quality, with utility gas correlating to increased air particulate matter and electricity the inverse (charts below). The graphs for these two variables are largely inverse of each other because these are the two most widely used fuel sources for households in the US. They also showed an interesting relationship to income group, where we see lower income counties using more electricity and vice verse for utility gas. 
+
+#### Disclaimers about the Data
+The variability in county size made the collection of air quality data overly generalized to a broader area and may include air sampling sites that were not actually within the county. Air quality sample sites are clustered around more populous areas, particularly the East and West coast, while more rural areas lack in the infrastructure to get fully comprehensive data. 
+
+
+
+
 
 ### Libraries
 ```python
