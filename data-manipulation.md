@@ -149,7 +149,7 @@ for i in variables:
 
 ### Linear regression model of variables with highest correlation to AQI, indicating contribution to worse air quality
 
-<img width="550" height="480" alt="screenshot" src="PNG-images/OLS model results.png" />
+<img width="600" height="480" alt="screenshot" src="PNG-images/OLS model results.png" />
 
 ```python
 mod = smf.ols(formula= 'Q("Average AQI") ~ Q("Manufacturing") + Q("Wholesale trade") + Q("Utility gas") + Q("Coal")', data=data)
